@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">bStonkShop social logo</title>
+  <desc id="desc">A glowing bStonkShop monogram built from a shopping bag and market candles.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#16351f"/>
+      <stop offset="0.48" stop-color="#08140e"/>
+      <stop offset="1" stop-color="#020406"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d6ff7a"/>
+      <stop offset="0.55" stop-color="#46f2a8"/>
+      <stop offset="1" stop-color="#f6b94d"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#46f2a8" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="190" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#d6ff7a" stroke-width="2">
+    <path d="M90 235h844M90 365h844M90 495h844M90 625h844M90 755h844"/>
+    <path d="M235 90v844M365 90v844M495 90v844M625 90v844M755 90v844"/>
+  </g>
+  <g transform="translate(212 165)" filter="url(#shadow)">
+    <path d="M155 160c0-82 65-145 145-145s145 63 145 145" fill="none" stroke="url(#mark)" stroke-width="46" stroke-linecap="round"/>
+    <path d="M70 168h460l-44 418H114L70 168Z" fill="#07100b" stroke="url(#mark)" stroke-width="36" stroke-linejoin="round"/>
+    <path d="M167 490l84-106 75 62 120-170" fill="none" stroke="#d6ff7a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="300" y="610" text-anchor="middle" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="116" font-weight="1000">BSS</text>
+  </g>
+</svg>

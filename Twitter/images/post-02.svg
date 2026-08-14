@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="p2title p2desc">
+  <title id="p2title">Escrow before hype</title>
+  <desc id="p2desc">Buyer protection and merchant settlement by contract.</desc>
+  <defs>
+    <linearGradient id="p2bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#05070b"/>
+      <stop offset="0.58" stop-color="#0b1511"/>
+      <stop offset="1" stop-color="#171205"/>
+    </linearGradient>
+    <linearGradient id="p2line" x1="0" x2="1">
+      <stop offset="0" stop-color="#46f2a8"/>
+      <stop offset="1" stop-color="#f6b94d"/>
+    </linearGradient>
+    <filter id="p2glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      @keyframes p2float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
+      @keyframes p2dash { from { stroke-dashoffset: 700; } to { stroke-dashoffset: 0; } }
+      .p2float { animation: p2float 4s ease-in-out infinite; }
+      .p2dash { stroke-dasharray: 700; animation: p2dash 4s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#p2bg)"/>
+  <g opacity="0.14" stroke="#d6ff7a" stroke-width="2">
+    <path d="M0 180h1600M0 330h1600M0 480h1600M0 630h1600M0 780h1600"/>
+    <path d="M210 0v900M420 0v900M630 0v900M840 0v900M1050 0v900M1260 0v900M1470 0v900"/>
+  </g>
+  <text x="96" y="120" fill="#d6ff7a" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="950">bStonkShop Dispatch 02</text>
+  <text x="96" y="284" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="1000">Escrow before hype</text>
+  <text x="100" y="365" fill="#9da99d" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Buyer protection and merchant settlement by contract.</text>
+  <path class="p2dash" d="M104 690C270 650 334 528 492 565s230 142 372-3 235-182 394-102 180 82 260 28" fill="none" stroke="url(#p2line)" stroke-width="22" stroke-linecap="round" filter="url(#p2glow)"/>
+  <g class="p2float" transform="translate(1020 190)">
+    <rect width="420" height="490" rx="40" fill="#07100b" stroke="url(#p2line)" stroke-width="12"/>
+    <text x="42" y="78" fill="#9da99d" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">CHECKOUT ASSET</text>
+    <text x="42" y="148" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="70" font-weight="1000">ESCROW</text>
+    <rect x="42" y="205" width="336" height="62" rx="31" fill="#46f2a8" opacity="0.95"/>
+    <text x="210" y="247" text-anchor="middle" fill="#06100a" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="1000">ESCROW FUNDED</text>
+    <path d="M74 394l64-76 55 45 92-126" fill="none" stroke="#d6ff7a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="210" y="438" text-anchor="middle" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">@bStonkShop</text>
+  </g>
+</svg>

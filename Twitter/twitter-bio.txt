@@ -1,0 +1,1 @@
+Stock-backed tokens, real checkout utility. Building the shopping layer for market-backed assets on BNB Smart Chain.

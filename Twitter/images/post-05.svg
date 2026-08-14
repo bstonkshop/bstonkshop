@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="p5title p5desc">
+  <title id="p5title">Built on BSC</title>
+  <desc id="p5desc">Low-fee commerce for market-backed wallets.</desc>
+  <defs>
+    <linearGradient id="p5bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#05070b"/>
+      <stop offset="0.58" stop-color="#0b1511"/>
+      <stop offset="1" stop-color="#171205"/>
+    </linearGradient>
+    <linearGradient id="p5line" x1="0" x2="1">
+      <stop offset="0" stop-color="#d6ff7a"/>
+      <stop offset="1" stop-color="#f6b94d"/>
+    </linearGradient>
+    <filter id="p5glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      @keyframes p5float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
+      @keyframes p5dash { from { stroke-dashoffset: 700; } to { stroke-dashoffset: 0; } }
+      .p5float { animation: p5float 4s ease-in-out infinite; }
+      .p5dash { stroke-dasharray: 700; animation: p5dash 4s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#p5bg)"/>
+  <g opacity="0.14" stroke="#d6ff7a" stroke-width="2">
+    <path d="M0 180h1600M0 330h1600M0 480h1600M0 630h1600M0 780h1600"/>
+    <path d="M210 0v900M420 0v900M630 0v900M840 0v900M1050 0v900M1260 0v900M1470 0v900"/>
+  </g>
+  <text x="96" y="120" fill="#d6ff7a" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="950">bStonkShop Dispatch 05</text>
+  <text x="96" y="284" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="1000">Built on BSC</text>
+  <text x="100" y="365" fill="#9da99d" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Low-fee commerce for market-backed wallets.</text>
+  <path class="p5dash" d="M104 690C270 650 334 528 492 565s230 142 372-3 235-182 394-102 180 82 260 28" fill="none" stroke="url(#p5line)" stroke-width="22" stroke-linecap="round" filter="url(#p5glow)"/>
+  <g class="p5float" transform="translate(1020 190)">
+    <rect width="420" height="490" rx="40" fill="#07100b" stroke="url(#p5line)" stroke-width="12"/>
+    <text x="42" y="78" fill="#9da99d" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">CHECKOUT ASSET</text>
+    <text x="42" y="148" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="70" font-weight="1000">BSC</text>
+    <rect x="42" y="205" width="336" height="62" rx="31" fill="#d6ff7a" opacity="0.95"/>
+    <text x="210" y="247" text-anchor="middle" fill="#06100a" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="1000">ESCROW FUNDED</text>
+    <path d="M74 394l64-76 55 45 92-126" fill="none" stroke="#d6ff7a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="210" y="438" text-anchor="middle" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">@bStonkShop</text>
+  </g>
+</svg>

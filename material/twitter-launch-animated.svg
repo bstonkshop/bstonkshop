@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">bStonkShop animated launch card</title>
+  <desc id="desc">Animated market-backed shopping launch graphic for social posting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#04060a"/>
+      <stop offset="0.55" stop-color="#0a1510"/>
+      <stop offset="1" stop-color="#111006"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#d6ff7a"/>
+      <stop offset="0.5" stop-color="#46f2a8"/>
+      <stop offset="1" stop-color="#f6b94d"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-420px); } }
+      @keyframes pulse { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.02); } }
+      @keyframes draw { from { stroke-dashoffset: 820; } to { stroke-dashoffset: 0; } }
+      .ticker { animation: slide 9s linear infinite; }
+      .pulse { transform-origin: 1140px 450px; animation: pulse 3s ease-in-out infinite; }
+      .chart { stroke-dasharray: 820; animation: draw 4s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#d6ff7a" stroke-width="2">
+    <path d="M0 170h1600M0 310h1600M0 450h1600M0 590h1600M0 730h1600"/>
+    <path d="M170 0v900M360 0v900M550 0v900M740 0v900M930 0v900M1120 0v900M1310 0v900M1500 0v900"/>
+  </g>
+  <g class="ticker" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">
+    <text x="80" y="82" fill="#d6ff7a">$AAPL +1.8%</text>
+    <text x="370" y="82" fill="#46f2a8">$NVDA +2.1%</text>
+    <text x="690" y="82" fill="#f6b94d">$TSLA +3.4%</text>
+    <text x="990" y="82" fill="#72d8ff">$MSFT +0.9%</text>
+    <text x="1300" y="82" fill="#d6ff7a">BSC CHECKOUT LIVE</text>
+    <text x="1720" y="82" fill="#46f2a8">$AAPL +1.8%</text>
+  </g>
+  <text x="100" y="285" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="1000">bStonkShop</text>
+  <text x="104" y="360" fill="#d6ff7a" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="900">Shop with market-backed momentum.</text>
+  <text x="106" y="426" fill="#9da99d" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="650">Stock-backed tokens. Real checkout utility. Built on BNB Smart Chain.</text>
+  <path class="chart" d="M120 690C260 660 280 560 400 585S560 685 690 570S845 410 980 458s210 66 342-104" fill="none" stroke="url(#accent)" stroke-width="24" stroke-linecap="round" filter="url(#glow)"/>
+  <g class="pulse">
+    <rect x="1010" y="210" width="420" height="420" rx="42" fill="#07100b" stroke="url(#accent)" stroke-width="16"/>
+    <path d="M1114 330c0-59 47-104 106-104s106 45 106 104" fill="none" stroke="url(#accent)" stroke-width="30" stroke-linecap="round"/>
+    <path d="M1064 332h312l-30 238h-252l-30-238Z" fill="#0b1117" stroke="url(#accent)" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M1134 502l54-67 50 42 79-111" fill="none" stroke="#d6ff7a" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1220" y="720" text-anchor="middle" fill="#f3f7eb" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="950">@bStonkShop</text>
+  </g>
+</svg>

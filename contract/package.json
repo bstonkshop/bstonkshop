@@ -1,0 +1,19 @@
+{
+  "name": "bstonkshop-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network bscTestnet"
+  },
+  "dependencies": {
+    "@nomiclabs/hardhat-ethers": "2.2.3",
+    "@openzeppelin/contracts": "4.9.6",
+    "chai": "4.3.10",
+    "dotenv": "16.4.5",
+    "ethers": "5.7.2",
+    "hardhat": "2.19.5"
+  },
+  "devDependencies": {}
+}
