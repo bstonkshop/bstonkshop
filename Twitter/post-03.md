@@ -1,6 +1,6 @@
 # Whitelist the assets
 
-Image: `images/post-03.svg`
+Image: `images/post-03.gif`
 
 bStonkShop is designed around whitelisted stock-backed payment assets.
 

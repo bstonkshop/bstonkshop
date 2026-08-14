@@ -1,6 +1,6 @@
 ## Post 1: Stocks meet checkout
 
-Image: `images/post-01.svg`
+Image: `images/post-01.gif`
 
 bStonkShop is building the shopping layer for stock-backed tokens on BNB Smart Chain.
 
@@ -10,7 +10,7 @@ Follow @bStonkShop for the build.
 
 ## Post 2: Escrow before hype
 
-Image: `images/post-02.svg`
+Image: `images/post-02.gif`
 
 Checkout needs trust.
 
@@ -20,7 +20,7 @@ Stock-backed payments deserve serious commerce rails.
 
 ## Post 3: Whitelist the assets
 
-Image: `images/post-03.svg`
+Image: `images/post-03.gif`
 
 bStonkShop is designed around whitelisted stock-backed payment assets.
 
@@ -30,7 +30,7 @@ Real-world exposure needs real operational discipline.
 
 ## Post 4: For merchants
 
-Image: `images/post-04.svg`
+Image: `images/post-04.gif`
 
 Merchants should be able to accept stock-backed tokens without becoming a trading desk.
 
@@ -40,7 +40,7 @@ The market can shop.
 
 ## Post 5: Built on BSC
 
-Image: `images/post-05.svg`
+Image: `images/post-05.gif`
 
 bStonkShop is targeting BNB Smart Chain because checkout should be fast, affordable, and familiar to retail crypto users.
 

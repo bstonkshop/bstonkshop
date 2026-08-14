@@ -1,6 +1,6 @@
 # Escrow before hype
 
-Image: `images/post-02.svg`
+Image: `images/post-02.gif`
 
 Checkout needs trust.
 

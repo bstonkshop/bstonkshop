@@ -1,6 +1,6 @@
 # Stocks meet checkout
 
-Image: `images/post-01.svg`
+Image: `images/post-01.gif`
 
 bStonkShop is building the shopping layer for stock-backed tokens on BNB Smart Chain.
 

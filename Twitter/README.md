@@ -1,6 +1,6 @@
 # bStonkShop X/Twitter Launch Kit
 
-Use the bio in `twitter-bio.txt` and publish the five post drafts in sequence. Each post has a matching animated SVG in `Twitter/images/`.
+Use the bio in `twitter-bio.txt` and publish the five post drafts in sequence. Each post has a matching animated GIF in `Twitter/images/`.
 
 Recommended cadence:
 

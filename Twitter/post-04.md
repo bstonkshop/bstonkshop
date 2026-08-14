@@ -1,6 +1,6 @@
 # For merchants
 
-Image: `images/post-04.svg`
+Image: `images/post-04.gif`
 
 Merchants should be able to accept stock-backed tokens without becoming a trading desk.
 

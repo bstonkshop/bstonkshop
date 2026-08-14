@@ -1,6 +1,6 @@
 # Built on BSC
 
-Image: `images/post-05.svg`
+Image: `images/post-05.gif`
 
 bStonkShop is targeting BNB Smart Chain because checkout should be fast, affordable, and familiar to retail crypto users.
 
